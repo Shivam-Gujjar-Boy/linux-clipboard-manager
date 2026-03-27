@@ -1,0 +1,12 @@
+Collecting PyQt6
+  Using cached pyqt6-6.10.2-cp39-abi3-manylinux_2_34_x86_64.whl.metadata (2.1 kB)
+Collecting PyGObject
+  Using cached pygobject-3.56.2.tar.gz (1.4 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
