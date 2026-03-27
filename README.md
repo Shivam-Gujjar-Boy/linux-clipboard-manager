@@ -22,7 +22,7 @@ This project is tested primarily on Ubuntu/Debian systems.
 1) Clone and enter the project:
 
 ```bash
-git clone <your-repo-url>
+git clone git@github.com:Shivam-Gujjar-Boy/linux-clipboard-manager.git
 cd clipboard-manager
 ```
 
